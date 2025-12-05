@@ -1,0 +1,89 @@
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: white;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.card-avatar {
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  margin-right: 15px;
+  object-fit: cover;
+}
+
+.card-user-info {
+  flex: 1;
+}
+
+.card-name {
+  margin: 0 0 5px 0;
+  font-size: 1.5rem;
+}
+
+.card-location {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.card-details {
+  margin-bottom: 10px;
+}
+
+.card-detail {
+  margin: 5px 0;
+}
+
+.card-footer {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 8px 16px;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.btn-upvote {
+  background-color: #4CAF50;
+}
+
+.btn-downvote {
+  background-color: #f44336;
+}
+
+.card-votes {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
